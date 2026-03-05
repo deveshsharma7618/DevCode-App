@@ -42,6 +42,7 @@ sealed class Screen(val route: String, val title: String, val icon: ImageVector)
 }
 
 class MainActivity : ComponentActivity() {
+
     @OptIn(ExperimentalMaterial3Api::class)
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -158,7 +159,7 @@ class MainActivity : ComponentActivity() {
                         ) { innerPadding ->
                             NavHost(
                                 navController = navController,
-                                startDestination = Screen.Certificates.route,
+                                startDestination = Screen.Home.route,
                                 modifier = Modifier.padding(innerPadding)
                             ) {
                                 composable(Screen.Home.route) { HomeScreen() }

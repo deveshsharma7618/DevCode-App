@@ -108,8 +108,6 @@ fun HomeScreen() {
             Image(
                 painter = painterResource(id = R.drawable.profile_pic),
                 contentDescription = "Profile Pic",
-                // 1. fillMaxSize makes it fill the 150dp Box
-                // 2. clip(CircleShape) makes the image round
                 modifier = Modifier
                     .fillMaxSize()
                     .clip(CircleShape),
